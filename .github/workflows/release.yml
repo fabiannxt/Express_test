@@ -13,9 +13,12 @@ jobs:
       - name: Version prüfen
         env:
           GH_TOKEN: ${{ github.token }}
-          BEREIT: ${{ secrets.SIGNATUR_SCHLUESSEL != '' && secrets.SIGNATUR_PASSWORT != '' }}
+          SCHLUESSEL_DA: ${{ secrets.SIGNATUR_SCHLUESSEL != '' }}
+          PASSWORT_DA: ${{ secrets.SIGNATUR_PASSWORT != '' }}
         run: |
-          [ "$BEREIT" = true ] || { echo "::error::SIGNATUR_SCHLUESSEL oder SIGNATUR_PASSWORT fehlt bei den Secrets"; exit 1; }
+          [ "$SCHLUESSEL_DA" = true ] || echo "::error::SIGNATUR_SCHLUESSEL fehlt bei den Secrets"
+          [ "$PASSWORT_DA" = true ] || echo "::error::SIGNATUR_PASSWORT fehlt bei den Secrets"
+          [ "$SCHLUESSEL_DA$PASSWORT_DA" = truetrue ] || exit 1
           version=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts)
           if gh release view "v$version" >/dev/null 2>&1; then
             echo "::error::Version $version ist schon veröffentlicht"; exit 1
