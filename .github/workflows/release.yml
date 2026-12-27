@@ -1,0 +1,43 @@
+name: Release
+# Nur von Hand. Die Tests laufen vorher auf dem Entwicklungsrechner, damit hier wenig Zeit verbraucht wird.
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - name: Version prüfen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEREIT: ${{ secrets.SIGNATUR_SCHLUESSEL != '' && secrets.SIGNATUR_PASSWORT != '' }}
+        run: |
+          [ "$BEREIT" = true ] || { echo "::error::SIGNATUR_SCHLUESSEL oder SIGNATUR_PASSWORT fehlt bei den Secrets"; exit 1; }
+          version=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts)
+          if gh release view "v$version" >/dev/null 2>&1; then
+            echo "::error::Version $version ist schon veröffentlicht"; exit 1
+          fi
+          awk -v v="$version" '/^## /{an = ($2 == v); next} an' CHANGELOG.md > "$RUNNER_TEMP/text.md"
+          grep -q . "$RUNNER_TEMP/text.md" || { echo "::error::Im CHANGELOG fehlt Version $version"; exit 1; }
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+      - name: App bauen
+        run: ./gradlew --console=plain :app:assembleRelease
+      - name: App unterschreiben
+        env:
+          SCHLUESSEL: ${{ secrets.SIGNATUR_SCHLUESSEL }}
+          PASSWORT: ${{ secrets.SIGNATUR_PASSWORT }}
+        run: werkzeuge/unterschreiben.sh "tonlage-$VERSION.apk"
+      - name: Release veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v$VERSION" "tonlage-$VERSION.apk" --target "$GITHUB_SHA" \
+            --title "$VERSION" --notes-file "$RUNNER_TEMP/text.md"

@@ -16,7 +16,9 @@ Android-App zum Lernen von Südvietnamesisch. Arbeitsname „Tonlage“ (`app/sr
 - Ehrlich sagen, was nicht getestet ist.
 - Zu jedem gemeldeten Fehler gehört ein Test.
 - Klein halten: erst ausprobieren, dann erweitern. Keine Funktion entfernen, ohne zu fragen.
-- Release nur auf Ansage.
+- Release nur auf Ansage: `versionCode` und `versionName` erhöhen, `CHANGELOG.md` ergänzen, dann den Ablauf „Release“ starten.
+- **GitHub-Minuten sparen** (27.12.2026): Tests laufen auf dem Entwicklungsrechner, nicht bei jedem Push. Der Ablauf
+  „Tests“ mit Emulator nur vor größeren Änderungen. Änderungen gebündelt pushen.
 
 ## Daten
 - Neue Felder im `Lernstand` brauchen Standardwerte. Unbekannte Felder werden ignoriert.
