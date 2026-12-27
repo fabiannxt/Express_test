@@ -1,0 +1,546 @@
+{
+ "dialekt": "Süden (Saigon)",
+ "von_muttersprachler_geprueft": false,
+ "tage": [
+  {
+   "tag": 1,
+   "titel": "Töne",
+   "ziel": "Die fünf Töne unterscheiden",
+   "erklaerungen": [
+    "Im Süden klingen hỏi und ngã gleich. Du lernst sechs Zeichen, aber nur fünf Töne."
+   ],
+   "karten": [
+    {
+     "id": "t1-01",
+     "vi": "ma",
+     "de": "Geist",
+     "hinweis": "Ton ngang: gleichmäßig, eher hoch",
+     "audio": "a001"
+    },
+    {
+     "id": "t1-02",
+     "vi": "má",
+     "de": "Mama",
+     "hinweis": "Ton sắc: steigt",
+     "audio": "a002"
+    },
+    {
+     "id": "t1-03",
+     "vi": "mà",
+     "de": "aber",
+     "hinweis": "Ton huyền: fällt sanft",
+     "audio": "a003"
+    },
+    {
+     "id": "t1-04",
+     "vi": "mả",
+     "de": "Grab",
+     "hinweis": "Ton hỏi: sinkt, dann steigt",
+     "audio": "a004"
+    },
+    {
+     "id": "t1-05",
+     "vi": "mã",
+     "de": "Code",
+     "hinweis": "Ton ngã: im Süden gleich wie hỏi",
+     "audio": "a005"
+    },
+    {
+     "id": "t1-06",
+     "vi": "mạ",
+     "de": "Reissetzling",
+     "hinweis": "Ton nặng: tief, mit kleiner Senke",
+     "audio": "a006"
+    }
+   ]
+  },
+  {
+   "tag": 2,
+   "titel": "Begrüßen",
+   "ziel": "Eltern begrüßen und höflich antworten",
+   "erklaerungen": [
+    "Setz statt ba und má die passende Anrede ein.",
+    "Con heißt Kind und steht für ich, wenn du mit Eltern, Großeltern oder Menschen in deren Alter sprichst."
+   ],
+   "karten": [
+    {
+     "id": "t2-01",
+     "vi": "Con chào ba.",
+     "de": "Hallo, Papa.",
+     "hinweis": "con = ich (als Kind), chào = grüßen",
+     "audio": "a007"
+    },
+    {
+     "id": "t2-02",
+     "vi": "Con chào má.",
+     "de": "Hallo, Mama.",
+     "hinweis": "",
+     "audio": "a008"
+    },
+    {
+     "id": "t2-03",
+     "vi": "Dạ.",
+     "de": "Ja. (höflich)",
+     "hinweis": "d klingt im Süden wie deutsches j, tiefer Ton",
+     "audio": "a009"
+    },
+    {
+     "id": "t2-04",
+     "vi": "Con cảm ơn má.",
+     "de": "Danke, Mama.",
+     "hinweis": "cảm ơn = danken",
+     "audio": "a010"
+    },
+    {
+     "id": "t2-05",
+     "vi": "ba",
+     "de": "Papa",
+     "hinweis": "südlich, im Norden bố",
+     "audio": "a011"
+    },
+    {
+     "id": "t2-06",
+     "vi": "con",
+     "de": "Kind; ich (gegenüber Eltern und Großeltern)",
+     "hinweis": "",
+     "audio": "a012"
+    }
+   ]
+  },
+  {
+   "tag": 3,
+   "titel": "Vokale",
+   "ziel": "Die Vokale e/ê, o/ô/ơ und u/ư",
+   "erklaerungen": [
+    "e wie in Bär, ê wie in See.",
+    "o wie in Gott, ô wie in Boot, ơ wie ö mit breiten Lippen.",
+    "u wie in Hut, ư wie u mit breiten Lippen."
+   ],
+   "karten": [
+    {
+     "id": "t3-01",
+     "vi": "Con nhớ má.",
+     "de": "Ich vermisse dich, Mama.",
+     "hinweis": "ơ wie ö mit breiten Lippen",
+     "audio": "a013"
+    },
+    {
+     "id": "t3-02",
+     "vi": "Con thương ba má.",
+     "de": "Ich hab euch lieb, Mama und Papa.",
+     "hinweis": "ươ: ư wie u mit breiten Lippen, dann ơ",
+     "audio": "a014"
+    },
+    {
+     "id": "t3-03",
+     "vi": "nhớ",
+     "de": "vermissen; sich erinnern",
+     "hinweis": "nh wie nj",
+     "audio": "a015"
+    },
+    {
+     "id": "t3-04",
+     "vi": "thương",
+     "de": "lieb haben",
+     "hinweis": "th: t mit Hauch",
+     "audio": "a016"
+    }
+   ]
+  },
+  {
+   "tag": 4,
+   "titel": "Anlaute",
+   "ziel": "Anlaute đ, d/gi, v, kh, nh, t/th",
+   "erklaerungen": [
+    "đ ähnlich wie deutsches d, d und gi wie deutsches j.",
+    "v im Alltag oft wie j, bei sorgfältigem Sprechen wie w.",
+    "kh wie ch in ach, nh wie nj.",
+    "t ohne Hauch, th mit Hauch."
+   ],
+   "karten": [
+    {
+     "id": "t4-01",
+     "vi": "đi",
+     "de": "gehen",
+     "hinweis": "đ ähnlich wie deutsches d",
+     "audio": "a017"
+    },
+    {
+     "id": "t4-02",
+     "vi": "dì",
+     "de": "Tante (Schwester der Mutter)",
+     "hinweis": "d wie deutsches j",
+     "audio": "a018"
+    },
+    {
+     "id": "t4-03",
+     "vi": "về",
+     "de": "zurückkehren",
+     "hinweis": "v im Alltag oft wie j",
+     "audio": "a019"
+    },
+    {
+     "id": "t4-04",
+     "vi": "không",
+     "de": "nicht; nein",
+     "hinweis": "kh wie ch in ach",
+     "audio": "a020"
+    },
+    {
+     "id": "t4-05",
+     "vi": "nhà",
+     "de": "Haus; Zuhause",
+     "hinweis": "nh wie nj",
+     "audio": "a021"
+    },
+    {
+     "id": "t4-06",
+     "vi": "tôi",
+     "de": "ich (neutral, nicht in der Familie)",
+     "hinweis": "t ohne Hauch",
+     "audio": "a022"
+    },
+    {
+     "id": "t4-07",
+     "vi": "thôi",
+     "de": "genug; lass gut sein",
+     "hinweis": "th: t mit Hauch",
+     "audio": "a023"
+    },
+    {
+     "id": "t4-08",
+     "vi": "Con đi nha.",
+     "de": "Ich gehe jetzt.",
+     "hinweis": "nha macht den Satz freundlich",
+     "audio": "a024"
+    },
+    {
+     "id": "t4-09",
+     "vi": "Con về nhà.",
+     "de": "Ich gehe nach Hause.",
+     "hinweis": "",
+     "audio": "a025"
+    }
+   ]
+  },
+  {
+   "tag": 5,
+   "titel": "Vorstellen",
+   "ziel": "Dich vorstellen",
+   "erklaerungen": [
+    "Wer noch nicht viel kann, sagt das am besten gleich dazu und bittet um langsames Sprechen."
+   ],
+   "karten": [
+    {
+     "id": "t5-01",
+     "vi": "Con tên là …",
+     "de": "Ich heiße …",
+     "hinweis": "tên = Name, là = sein. Häng deinen Namen an.",
+     "audio": "a026"
+    },
+    {
+     "id": "t5-02",
+     "vi": "Con đang học tiếng Việt.",
+     "de": "Ich lerne gerade Vietnamesisch.",
+     "hinweis": "đang = gerade, học = lernen",
+     "audio": "a027"
+    },
+    {
+     "id": "t5-03",
+     "vi": "Con nói chưa giỏi.",
+     "de": "Ich spreche noch nicht gut.",
+     "hinweis": "nói = sprechen, chưa = noch nicht, giỏi = gut",
+     "audio": "a028"
+    },
+    {
+     "id": "t5-04",
+     "vi": "Nói chậm giùm con nha.",
+     "de": "Sprich bitte langsam.",
+     "hinweis": "chậm = langsam, giùm = bitte, mir zuliebe",
+     "audio": "a029"
+    }
+   ]
+  },
+  {
+   "tag": 6,
+   "titel": "Endlaute",
+   "ziel": "Endlaute und die Frage nach dem Essen",
+   "erklaerungen": [
+    "-n klingt nach vielen Vokalen wie -ng, -t wie -k.",
+    "-nh klingt wie -n, -ch wie -t.",
+    "-p, -t und -k werden nur geschlossen, ohne Hauch.",
+    "Die Frage nach dem Essen zeigt auch Zuneigung."
+   ],
+   "karten": [
+    {
+     "id": "t6-01",
+     "vi": "bạn",
+     "de": "Freund, Freundin",
+     "hinweis": "-n klingt hier wie -ng",
+     "audio": "a030"
+    },
+    {
+     "id": "t6-02",
+     "vi": "mắt",
+     "de": "Auge",
+     "hinweis": "-t klingt hier wie -k",
+     "audio": "a031"
+    },
+    {
+     "id": "t6-03",
+     "vi": "anh",
+     "de": "älterer Bruder; etwas älterer Mann",
+     "hinweis": "-nh klingt wie -n",
+     "audio": "a032"
+    },
+    {
+     "id": "t6-04",
+     "vi": "sách",
+     "de": "Buch",
+     "hinweis": "-ch klingt wie -t",
+     "audio": "a033"
+    },
+    {
+     "id": "t6-05",
+     "vi": "Má ăn cơm chưa?",
+     "de": "Hast du schon gegessen, Mama?",
+     "hinweis": "ăn cơm = essen, wörtlich Reis essen",
+     "audio": "a034"
+    },
+    {
+     "id": "t6-06",
+     "vi": "Dạ, con ăn rồi.",
+     "de": "Ja, ich habe schon gegessen.",
+     "hinweis": "rồi = schon",
+     "audio": "a035"
+    },
+    {
+     "id": "t6-07",
+     "vi": "Dạ, chưa.",
+     "de": "Noch nicht. (höflich)",
+     "hinweis": "",
+     "audio": "a036"
+    }
+   ]
+  },
+  {
+   "tag": 7,
+   "titel": "Gespräch",
+   "ziel": "Ein erstes kurzes Gespräch",
+   "erklaerungen": [
+    "Sprich beide Rollen laut."
+   ],
+   "karten": [
+    {
+     "id": "t7-01",
+     "vi": "Má ăn rồi. Con ăn chưa?",
+     "de": "Ich (Mama) habe schon gegessen. Und du?",
+     "hinweis": "Mama nennt sich selbst má",
+     "audio": "a037"
+    },
+    {
+     "id": "t7-02",
+     "vi": "Con ăn cơm nha!",
+     "de": "Iss doch etwas! (Mama zu dir)",
+     "hinweis": "",
+     "audio": "a038"
+    },
+    {
+     "id": "t7-03",
+     "vi": "Dạ, con cảm ơn má.",
+     "de": "Danke, Mama. (höflich, mit Ja am Anfang)",
+     "hinweis": "",
+     "audio": "a039"
+    },
+    {
+     "id": "t7-04",
+     "vi": "Cho con một ly cà phê sữa đá nha.",
+     "de": "Einen Eiskaffee mit Kondensmilch, bitte.",
+     "hinweis": "cho = geben, một ly = ein Glas, sữa = Milch, đá = Eis",
+     "audio": "a040"
+    }
+   ],
+   "dialog": [
+    {
+     "rolle": "du",
+     "vi": "Con chào má. Má ăn cơm chưa?",
+     "de": "Hallo, Mama. Hast du schon gegessen?",
+     "audio": "a041"
+    },
+    {
+     "rolle": "mama",
+     "vi": "Má ăn rồi. Con ăn chưa?",
+     "de": "Ich habe schon gegessen. Und du?",
+     "audio": "a037"
+    },
+    {
+     "rolle": "du",
+     "vi": "Dạ, chưa.",
+     "de": "Noch nicht.",
+     "audio": "a036"
+    },
+    {
+     "rolle": "mama",
+     "vi": "Con ăn cơm nha!",
+     "de": "Iss doch etwas!",
+     "audio": "a038"
+    },
+    {
+     "rolle": "du",
+     "vi": "Dạ, con cảm ơn má.",
+     "de": "Danke, Mama.",
+     "audio": "a039"
+    }
+   ]
+  }
+ ],
+ "toene": [
+  {
+   "ton": "ngang",
+   "zielkurve_halbtoene": [
+    0,
+    0,
+    0
+   ],
+   "woerter": [
+    {
+     "vi": "ma",
+     "audio": "a001",
+     "de": "Geist"
+    },
+    {
+     "vi": "ba",
+     "audio": "a011",
+     "de": "Papa"
+    },
+    {
+     "vi": "con",
+     "audio": "a012",
+     "de": "Kind, ich"
+    }
+   ],
+   "anleitung": "Gleichmäßig halten, eher hoch."
+  },
+  {
+   "ton": "sắc",
+   "zielkurve_halbtoene": [
+    -1,
+    1,
+    5
+   ],
+   "woerter": [
+    {
+     "vi": "má",
+     "audio": "a002",
+     "de": "Mama"
+    },
+    {
+     "vi": "có",
+     "audio": "a042",
+     "de": "haben"
+    },
+    {
+     "vi": "cá",
+     "audio": "a043",
+     "de": "Fisch"
+    }
+   ],
+   "anleitung": "Nach oben ziehen, wie bei der Frage „Ja?“"
+  },
+  {
+   "ton": "huyền",
+   "zielkurve_halbtoene": [
+    -2,
+    -3.5,
+    -5
+   ],
+   "woerter": [
+    {
+     "vi": "mà",
+     "audio": "a003",
+     "de": "aber"
+    },
+    {
+     "vi": "bà",
+     "audio": "a044",
+     "de": "Großmutter"
+    },
+    {
+     "vi": "nhà",
+     "audio": "a021",
+     "de": "Haus"
+    }
+   ],
+   "anleitung": "Sanft nach unten fallen lassen."
+  },
+  {
+   "ton": "hỏi / ngã",
+   "zielkurve_halbtoene": [
+    -3,
+    -5.5,
+    1
+   ],
+   "woerter": [
+    {
+     "vi": "mả",
+     "audio": "a004",
+     "de": "Grab"
+    },
+    {
+     "vi": "cỏ",
+     "audio": "a045",
+     "de": "Gras"
+    },
+    {
+     "vi": "mã",
+     "audio": "a005",
+     "de": "Code"
+    }
+   ],
+   "anleitung": "Erst sinken, dann deutlich steigen."
+  },
+  {
+   "ton": "nặng",
+   "zielkurve_halbtoene": [
+    -4,
+    -6,
+    -4.5
+   ],
+   "woerter": [
+    {
+     "vi": "mạ",
+     "audio": "a006",
+     "de": "Reissetzling"
+    },
+    {
+     "vi": "dạ",
+     "audio": "a046",
+     "de": "ja (höflich)"
+    },
+    {
+     "vi": "chị",
+     "audio": "a047",
+     "de": "ältere Schwester"
+    }
+   ],
+   "anleitung": "Tief bleiben, mit einer kleinen Senke."
+  }
+ ],
+ "stimmen": [
+  {
+   "id": "my-duyen",
+   "name": "Mỹ Duyên",
+   "beschreibung": "weiblich"
+  },
+  {
+   "id": "thuc-doan",
+   "name": "Thục Đoan",
+   "beschreibung": "weiblich"
+  },
+  {
+   "id": "minh-triet",
+   "name": "Minh Triết",
+   "beschreibung": "männlich"
+  }
+ ]
+}

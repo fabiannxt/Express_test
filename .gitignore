@@ -1,0 +1,13 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+# Schlüssel und Sicherungen gehören nie ins Repository
+*.jks
+*.keystore
+*.p12
+keystore.properties
+tonlage-sicherung*.json
+__pycache__/
